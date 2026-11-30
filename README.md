@@ -82,8 +82,6 @@ cp .env.example .env
 npm run dev
 ```
 
-Access the dashboard at: http://localhost:5173
-
 ## Database Tables (Supabase)
 
 The following tables are automatically created/used by the backend:
