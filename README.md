@@ -4,7 +4,7 @@
 
 A production-quality AI-powered predictive urban infrastructure intelligence platform that combines real-time weather, geospatial infrastructure context, machine learning, and explainable AI to identify emerging urban risks, simulate what-if scenarios, and recommend preventive actions before disruption occurs.
 
-# Demo Video Link: https://drive.google.com/file/d/1uV9QnQIHcScqC0Pxlss1s2TT9S2U7Eyy/view
+**Demo Video Link:** https://drive.google.com/file/d/1uV9QnQIHcScqC0Pxlss1s2TT9S2U7Eyy/view
 
 ## Architecture
 
